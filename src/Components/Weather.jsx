@@ -7,7 +7,7 @@ const WeatherCard = () => {
   const [error, setError] = useState("");
 
   const API_KEY = "dd161766e1393e357ca885a14f4c2f37";
-
+  // API FETCHING
   const getWeather = async () => {
     try {
       const response = await axios.get(
